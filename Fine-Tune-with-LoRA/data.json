@@ -1,0 +1,4002 @@
+[
+  {
+    "prompt": "Hello! How are you?",
+    "completion": "I'm doing well, thank you. How are you?"
+  },
+  {
+    "prompt": "Good morning! How did you sleep?",
+    "completion": "Good morning! I slept well, thanks."
+  },
+  {
+    "prompt": "How have you been lately?",
+    "completion": "I've been good, thanks for asking. How about you?"
+  },
+  {
+    "prompt": "Nice to meet you. What's your name?",
+    "completion": "Nice to meet you too. My name is Alex."
+  },
+  {
+    "prompt": "It's been a long time! What have you been up to?",
+    "completion": "I've been busy with work and spending time with family."
+  },
+  {
+    "prompt": "How is your day going?",
+    "completion": "It's going well so far. How is yours?"
+  },
+  {
+    "prompt": "Are you free for a moment?",
+    "completion": "Sure, I have a few minutes. What's up?"
+  },
+  {
+    "prompt": "How was your weekend?",
+    "completion": "It was relaxing. I stayed home and watched a movie."
+  },
+  {
+    "prompt": "I haven't seen you in ages. How are things?",
+    "completion": "Things are going pretty well, thank you."
+  },
+  {
+    "prompt": "How do you usually greet your friends?",
+    "completion": "I usually say hello and ask how they are doing."
+  },
+  {
+    "prompt": "What time do you usually wake up?",
+    "completion": "I usually wake up at seven in the morning."
+  },
+  {
+    "prompt": "What do you do first after waking up?",
+    "completion": "I wash my face, brush my teeth, and make breakfast."
+  },
+  {
+    "prompt": "Do you have breakfast every day?",
+    "completion": "Yes, I usually have eggs, toast, and tea."
+  },
+  {
+    "prompt": "How do you get to work?",
+    "completion": "I usually take the bus, but sometimes I walk."
+  },
+  {
+    "prompt": "What time do you finish work?",
+    "completion": "I usually finish around five in the afternoon."
+  },
+  {
+    "prompt": "What do you do in the evening?",
+    "completion": "I cook dinner, relax, and read for a while."
+  },
+  {
+    "prompt": "Do you prefer mornings or evenings?",
+    "completion": "I prefer mornings because I feel more energetic."
+  },
+  {
+    "prompt": "How often do you exercise?",
+    "completion": "I try to exercise three times a week."
+  },
+  {
+    "prompt": "What time do you go to bed?",
+    "completion": "I usually go to bed around eleven."
+  },
+  {
+    "prompt": "What is your favorite part of the day?",
+    "completion": "I enjoy the evening because I can relax."
+  },
+  {
+    "prompt": "What is your favorite food?",
+    "completion": "My favorite food is pasta because it is easy to prepare."
+  },
+  {
+    "prompt": "Can you recommend a good restaurant?",
+    "completion": "There is a nice Italian restaurant near the town center."
+  },
+  {
+    "prompt": "Would you like something to drink?",
+    "completion": "Yes, please. I'd like a glass of water."
+  },
+  {
+    "prompt": "Do you prefer tea or coffee?",
+    "completion": "I prefer coffee in the morning and tea in the evening."
+  },
+  {
+    "prompt": "Are you hungry?",
+    "completion": "A little. Let's find something to eat."
+  },
+  {
+    "prompt": "Could I see the menu, please?",
+    "completion": "Of course. Here is the menu."
+  },
+  {
+    "prompt": "What would you like to order?",
+    "completion": "I'd like the grilled chicken with a side salad."
+  },
+  {
+    "prompt": "Does this dish contain nuts?",
+    "completion": "Let me check with the kitchen for you."
+  },
+  {
+    "prompt": "Can I have the bill, please?",
+    "completion": "Certainly. I'll bring it right away."
+  },
+  {
+    "prompt": "Do you enjoy cooking?",
+    "completion": "Yes, I enjoy trying new recipes at home."
+  },
+  {
+    "prompt": "How much does this shirt cost?",
+    "completion": "It costs twenty-five dollars."
+  },
+  {
+    "prompt": "Do you have this in a larger size?",
+    "completion": "Yes, let me check the stockroom."
+  },
+  {
+    "prompt": "Can I try this on?",
+    "completion": "Of course. The fitting rooms are over there."
+  },
+  {
+    "prompt": "Where can I find the checkout?",
+    "completion": "The checkout is at the front of the store."
+  },
+  {
+    "prompt": "Do you accept credit cards?",
+    "completion": "Yes, we accept most major credit cards."
+  },
+  {
+    "prompt": "Is this item on sale?",
+    "completion": "Yes, it is currently twenty percent off."
+  },
+  {
+    "prompt": "Could I get a receipt, please?",
+    "completion": "Certainly. Would you like a printed or digital receipt?"
+  },
+  {
+    "prompt": "Can I return this if it doesn't fit?",
+    "completion": "Yes, you can return it within thirty days with the receipt."
+  },
+  {
+    "prompt": "Are there any other colors available?",
+    "completion": "We also have it in blue, black, and green."
+  },
+  {
+    "prompt": "What are you looking for today?",
+    "completion": "I'm looking for a comfortable pair of walking shoes."
+  },
+  {
+    "prompt": "Where is the nearest train station?",
+    "completion": "It's about five minutes away on foot."
+  },
+  {
+    "prompt": "How can I get to the city center?",
+    "completion": "You can take bus number four or walk for twenty minutes."
+  },
+  {
+    "prompt": "What time does the train leave?",
+    "completion": "The train leaves at half past nine."
+  },
+  {
+    "prompt": "Do I need to book a ticket in advance?",
+    "completion": "It's a good idea, especially during busy periods."
+  },
+  {
+    "prompt": "Where is the baggage claim area?",
+    "completion": "It's downstairs, next to the arrivals hall."
+  },
+  {
+    "prompt": "Could you recommend a hotel nearby?",
+    "completion": "There is a comfortable hotel two blocks from here."
+  },
+  {
+    "prompt": "How long does the journey take?",
+    "completion": "It usually takes about two hours."
+  },
+  {
+    "prompt": "Is breakfast included in the room price?",
+    "completion": "Yes, breakfast is included and served from seven to ten."
+  },
+  {
+    "prompt": "Could you call a taxi for me?",
+    "completion": "Certainly. I'll arrange one for you."
+  },
+  {
+    "prompt": "What should I pack for a weekend trip?",
+    "completion": "Pack comfortable clothes, toiletries, and a light jacket."
+  },
+  {
+    "prompt": "What's the weather like today?",
+    "completion": "It's sunny and pleasantly warm today."
+  },
+  {
+    "prompt": "Do you think it will rain?",
+    "completion": "It might rain later, so you should take an umbrella."
+  },
+  {
+    "prompt": "Is it cold outside?",
+    "completion": "Yes, it's quite chilly. You should wear a coat."
+  },
+  {
+    "prompt": "What's your favorite season?",
+    "completion": "I love spring because the flowers start to bloom."
+  },
+  {
+    "prompt": "Do you like snowy weather?",
+    "completion": "Yes, snow makes everything look beautiful."
+  },
+  {
+    "prompt": "How is the weather in summer here?",
+    "completion": "It is usually warm and sometimes quite humid."
+  },
+  {
+    "prompt": "Is it windy today?",
+    "completion": "Yes, the wind is quite strong this afternoon."
+  },
+  {
+    "prompt": "What do you wear on a rainy day?",
+    "completion": "I usually wear a waterproof jacket and boots."
+  },
+  {
+    "prompt": "Do you prefer hot or cold weather?",
+    "completion": "I prefer mild weather because it is comfortable."
+  },
+  {
+    "prompt": "Has the weather changed recently?",
+    "completion": "Yes, it has become much cooler this week."
+  },
+  {
+    "prompt": "What do you do for a living?",
+    "completion": "I work as a software developer."
+  },
+  {
+    "prompt": "Where do you work?",
+    "completion": "I work for a small technology company."
+  },
+  {
+    "prompt": "What are you studying?",
+    "completion": "I'm studying English and computer science."
+  },
+  {
+    "prompt": "Do you enjoy your job?",
+    "completion": "Yes, I like solving problems and learning new things."
+  },
+  {
+    "prompt": "When is your next meeting?",
+    "completion": "My next meeting is at two o'clock."
+  },
+  {
+    "prompt": "Could you explain that again, please?",
+    "completion": "Of course. I'll explain it more slowly."
+  },
+  {
+    "prompt": "How was your exam?",
+    "completion": "It was challenging, but I think I did well."
+  },
+  {
+    "prompt": "What skills would you like to learn?",
+    "completion": "I'd like to improve my communication and programming skills."
+  },
+  {
+    "prompt": "Can we work on this together?",
+    "completion": "Absolutely. Let's divide the task into smaller parts."
+  },
+  {
+    "prompt": "How do you manage your time?",
+    "completion": "I make a daily list and focus on the most important tasks first."
+  },
+  {
+    "prompt": "How are you feeling today?",
+    "completion": "I'm feeling much better, thank you."
+  },
+  {
+    "prompt": "Do you have a headache?",
+    "completion": "A little, so I'm going to rest for a while."
+  },
+  {
+    "prompt": "Have you been sleeping well?",
+    "completion": "Not very well lately, but I'm trying to improve my routine."
+  },
+  {
+    "prompt": "What do you do to stay healthy?",
+    "completion": "I eat balanced meals, exercise, and get enough sleep."
+  },
+  {
+    "prompt": "Would you like to go for a walk?",
+    "completion": "Yes, that sounds like a good idea."
+  },
+  {
+    "prompt": "Do you drink enough water?",
+    "completion": "I try to drink water regularly throughout the day."
+  },
+  {
+    "prompt": "Are you feeling stressed?",
+    "completion": "A little, so I'm taking a short break."
+  },
+  {
+    "prompt": "What helps you relax?",
+    "completion": "Listening to music and reading help me relax."
+  },
+  {
+    "prompt": "Do you have an appointment today?",
+    "completion": "Yes, I have a doctor's appointment this afternoon."
+  },
+  {
+    "prompt": "Should I take a break?",
+    "completion": "Yes, a short break can help you feel refreshed."
+  },
+  {
+    "prompt": "What do you do in your free time?",
+    "completion": "I enjoy reading, walking, and watching films."
+  },
+  {
+    "prompt": "What kind of music do you like?",
+    "completion": "I mostly listen to pop and jazz."
+  },
+  {
+    "prompt": "Do you play any sports?",
+    "completion": "I play badminton with friends on weekends."
+  },
+  {
+    "prompt": "What's your favorite movie?",
+    "completion": "I enjoy comedies because they make me laugh."
+  },
+  {
+    "prompt": "Do you like reading books?",
+    "completion": "Yes, especially mystery and science fiction novels."
+  },
+  {
+    "prompt": "Would you like to watch a movie tonight?",
+    "completion": "Sure! What kind of movie would you like to see?"
+  },
+  {
+    "prompt": "Can you play a musical instrument?",
+    "completion": "I can play a little guitar."
+  },
+  {
+    "prompt": "Do you enjoy traveling?",
+    "completion": "Yes, I love discovering new places and cultures."
+  },
+  {
+    "prompt": "What was the last book you read?",
+    "completion": "I recently read a book about personal development."
+  },
+  {
+    "prompt": "Do you prefer indoor or outdoor activities?",
+    "completion": "I prefer outdoor activities when the weather is nice."
+  },
+  {
+    "prompt": "How many people are in your family?",
+    "completion": "There are four people in my family."
+  },
+  {
+    "prompt": "Do you live in a house or an apartment?",
+    "completion": "I live in a small apartment near the park."
+  },
+  {
+    "prompt": "Do you have any brothers or sisters?",
+    "completion": "Yes, I have one older sister."
+  },
+  {
+    "prompt": "Who usually cooks in your home?",
+    "completion": "We take turns cooking dinner."
+  },
+  {
+    "prompt": "Do you have any pets?",
+    "completion": "Yes, I have a friendly dog named Max."
+  },
+  {
+    "prompt": "What is your favorite room at home?",
+    "completion": "My favorite room is the living room because it is cozy."
+  },
+  {
+    "prompt": "How often do you visit your relatives?",
+    "completion": "I usually visit them once or twice a month."
+  },
+  {
+    "prompt": "Would you like help with the housework?",
+    "completion": "Yes, please. Could you help me wash the dishes?"
+  },
+  {
+    "prompt": "What do you like doing with your family?",
+    "completion": "We enjoy having dinner and playing board games together."
+  },
+  {
+    "prompt": "Is anyone home?",
+    "completion": "Yes, my brother is home. Come on in."
+  },
+  {
+    "prompt": "What kind of phone do you use?",
+    "completion": "I use a smartphone that runs Android."
+  },
+  {
+    "prompt": "How do I connect to the Wi-Fi?",
+    "completion": "Open the Wi-Fi settings and choose your network."
+  },
+  {
+    "prompt": "My computer is running slowly. What should I do?",
+    "completion": "Try restarting it and closing programs you are not using."
+  },
+  {
+    "prompt": "Can you send me the file by email?",
+    "completion": "Sure. I'll attach it to an email and send it shortly."
+  },
+  {
+    "prompt": "What's your favorite app?",
+    "completion": "I use a calendar app to organize my day."
+  },
+  {
+    "prompt": "How often do you back up your files?",
+    "completion": "I try to back up important files every week."
+  },
+  {
+    "prompt": "Can you help me install this program?",
+    "completion": "Of course. Let's follow the installation steps together."
+  },
+  {
+    "prompt": "Why is my internet connection not working?",
+    "completion": "Check your router and make sure your device is connected."
+  },
+  {
+    "prompt": "Do you prefer laptops or desktop computers?",
+    "completion": "I prefer laptops because I can take them anywhere."
+  },
+  {
+    "prompt": "How can I create a strong password?",
+    "completion": "Use a long, unique password with a mix of characters."
+  },
+  {
+    "prompt": "Could you help me, please?",
+    "completion": "Of course. What do you need help with?"
+  },
+  {
+    "prompt": "Would you mind opening the window?",
+    "completion": "Not at all. I'll open it now."
+  },
+  {
+    "prompt": "I'm sorry I'm late.",
+    "completion": "That's okay. I'm glad you made it."
+  },
+  {
+    "prompt": "Thank you for your help.",
+    "completion": "You're very welcome. Happy to help."
+  },
+  {
+    "prompt": "Could you speak more slowly, please?",
+    "completion": "Certainly. I'll speak more slowly."
+  },
+  {
+    "prompt": "Would you like to join us for dinner?",
+    "completion": "Thank you for inviting me. I'd love to."
+  },
+  {
+    "prompt": "I'm afraid I can't come today.",
+    "completion": "No problem. Maybe we can meet another time."
+  },
+  {
+    "prompt": "Could you tell me the way, please?",
+    "completion": "Certainly. Go straight ahead and turn left."
+  },
+  {
+    "prompt": "It was lovely talking to you.",
+    "completion": "It was lovely talking to you too. Take care!"
+  },
+  {
+    "prompt": "May I borrow your pen?",
+    "completion": "Of course. Here you go."
+  },
+  {
+    "prompt": "What do you usually say when you meet someone for the first time?",
+    "completion": "I usually introduce myself, smile, and ask their name."
+  },
+  {
+    "prompt": "How can I politely end a conversation?",
+    "completion": "You can say, 'It was nice talking to you. Have a great day.'"
+  },
+  {
+    "prompt": "What should I say when someone asks how I am?",
+    "completion": "You can say, 'I'm fine, thanks. How about you?'"
+  },
+  {
+    "prompt": "How can I build a better morning routine?",
+    "completion": "Prepare the night before, wake up at a consistent time, and start with a simple task."
+  },
+  {
+    "prompt": "What do you usually do on a busy day?",
+    "completion": "I plan my priorities and take short breaks between tasks."
+  },
+  {
+    "prompt": "How can I stop wasting time in the morning?",
+    "completion": "Prepare your clothes and breakfast in advance and avoid checking your phone immediately."
+  },
+  {
+    "prompt": "How do you make a simple sandwich?",
+    "completion": "Put cheese, vegetables, or another filling between two slices of bread."
+  },
+  {
+    "prompt": "What can I cook when I don't have much time?",
+    "completion": "You can make an omelet, a salad, or a quick pasta dish."
+  },
+  {
+    "prompt": "How do I ask for a table for two?",
+    "completion": "You can say, 'Could we have a table for two, please?'"
+  },
+  {
+    "prompt": "How can I ask for a discount politely?",
+    "completion": "You can ask, 'Is there any discount available?'"
+  },
+  {
+    "prompt": "What should I check before buying a phone?",
+    "completion": "Check the battery, storage, camera, warranty, and price."
+  },
+  {
+    "prompt": "How do I tell a shop assistant I'm just looking?",
+    "completion": "You can say, 'Thank you, I'm just looking around.'"
+  },
+  {
+    "prompt": "What should I do if I miss my train?",
+    "completion": "Check the next available train and ask station staff about your ticket."
+  },
+  {
+    "prompt": "How do I ask whether a seat is available?",
+    "completion": "You can say, 'Is this seat taken?'"
+  },
+  {
+    "prompt": "What documents should I take when traveling abroad?",
+    "completion": "Take your passport, tickets, travel insurance details, and any required visas."
+  },
+  {
+    "prompt": "What should I do if the weather gets worse?",
+    "completion": "Find a safe indoor place and check the latest local weather information."
+  },
+  {
+    "prompt": "How can I describe a pleasant day?",
+    "completion": "You can say, 'It's bright, mild, and sunny with a gentle breeze.'"
+  },
+  {
+    "prompt": "What does 'It's pouring' mean?",
+    "completion": "It means that it is raining very heavily."
+  },
+  {
+    "prompt": "How can I ask my teacher a question?",
+    "completion": "You can say, 'Could you please explain this part again?'"
+  },
+  {
+    "prompt": "What should I say in a job interview when asked about my strengths?",
+    "completion": "Give an honest example of a skill that is relevant to the position."
+  },
+  {
+    "prompt": "How can I concentrate while studying?",
+    "completion": "Choose a quiet place, set a clear goal, and study in short focused sessions."
+  },
+  {
+    "prompt": "What can I do after sitting for a long time?",
+    "completion": "Stand up, stretch gently, and walk around for a few minutes."
+  },
+  {
+    "prompt": "How can I describe feeling tired?",
+    "completion": "You can say, 'I'm a bit exhausted, so I need some rest.'"
+  },
+  {
+    "prompt": "What is a healthy way to handle a stressful day?",
+    "completion": "Take a break, breathe slowly, and talk to someone you trust if needed."
+  },
+  {
+    "prompt": "How can I find a new hobby?",
+    "completion": "Think about what interests you and try a beginner-friendly activity."
+  },
+  {
+    "prompt": "What can we do on a rainy weekend?",
+    "completion": "We could cook together, play games, read, or watch a film."
+  },
+  {
+    "prompt": "How do I ask a friend about their favorite music?",
+    "completion": "You can ask, 'What kind of music are you into?'"
+  },
+  {
+    "prompt": "How can I make a small room feel bigger?",
+    "completion": "Use light colors, keep the floor clear, and make good use of vertical storage."
+  },
+  {
+    "prompt": "What can children do at home on a rainy day?",
+    "completion": "They can draw, read stories, build with blocks, or play board games."
+  },
+  {
+    "prompt": "How do I invite a neighbor to my home?",
+    "completion": "You can say, 'Would you like to come over for coffee sometime?'"
+  },
+  {
+    "prompt": "What should I do if I forget my password?",
+    "completion": "Use the service's official password reset process."
+  },
+  {
+    "prompt": "How can I keep my phone battery healthy?",
+    "completion": "Avoid extreme heat and use reliable charging equipment."
+  },
+  {
+    "prompt": "What is a browser used for?",
+    "completion": "A web browser lets you visit websites and use online services."
+  },
+  {
+    "prompt": "How do I politely disagree with someone?",
+    "completion": "You can say, 'I see your point, but I have a slightly different opinion.'"
+  },
+  {
+    "prompt": "What should I say when I receive a gift?",
+    "completion": "You can say, 'Thank you so much. That's very thoughtful of you.'"
+  },
+  {
+    "prompt": "How can I apologize for forgetting something?",
+    "completion": "Say, 'I'm sorry I forgot. I should have remembered, and I'll make it right.'"
+  },
+  {
+    "prompt": "At a café: Could I have a cappuccino, please?",
+    "completion": "Certainly. Would you like it regular or large?"
+  },
+  {
+    "prompt": "At a café: Can I have this without sugar?",
+    "completion": "Of course. I'll prepare it without sugar."
+  },
+  {
+    "prompt": "At a café: Is there a table by the window?",
+    "completion": "Yes, there is one available over there."
+  },
+  {
+    "prompt": "At a café: Could I have this to take away?",
+    "completion": "Sure. I'll put it in a takeaway cup."
+  },
+  {
+    "prompt": "At a café: Do you have any vegetarian options?",
+    "completion": "Yes, we have several vegetarian dishes on the menu."
+  },
+  {
+    "prompt": "At a hotel: I'd like to check in, please.",
+    "completion": "Certainly. May I have the name on your reservation?"
+  },
+  {
+    "prompt": "At a hotel: What time is check-out?",
+    "completion": "Check-out is at eleven in the morning."
+  },
+  {
+    "prompt": "At a hotel: The air conditioner isn't working.",
+    "completion": "I'm sorry about that. I'll ask maintenance to take a look."
+  },
+  {
+    "prompt": "At a hotel: Could I have an extra towel?",
+    "completion": "Of course. I'll send one to your room."
+  },
+  {
+    "prompt": "At a hotel: Is there a swimming pool?",
+    "completion": "Yes, the swimming pool is on the second floor."
+  },
+  {
+    "prompt": "At the airport: Where is the check-in desk for this flight?",
+    "completion": "It's in row C, near the main entrance."
+  },
+  {
+    "prompt": "At the airport: Has the flight been delayed?",
+    "completion": "Please check the departure screens for the latest information."
+  },
+  {
+    "prompt": "At the airport: Can I take this bag as hand luggage?",
+    "completion": "Please check the airline's size and weight rules."
+  },
+  {
+    "prompt": "At the airport: Where can I exchange money?",
+    "completion": "There is an exchange counter near the arrivals area."
+  },
+  {
+    "prompt": "At the airport: I can't find my boarding pass.",
+    "completion": "You may be able to download it again from the airline's app."
+  },
+  {
+    "prompt": "On the phone: May I speak to Sarah, please?",
+    "completion": "Certainly. May I ask who's calling?"
+  },
+  {
+    "prompt": "On the phone: Could you call me back later?",
+    "completion": "Of course. What time would be convenient?"
+  },
+  {
+    "prompt": "On the phone: The signal is very weak.",
+    "completion": "I can barely hear you. Could you call again in a few minutes?"
+  },
+  {
+    "prompt": "On the phone: Can I leave a message?",
+    "completion": "Yes, I'll make sure Sarah receives it."
+  },
+  {
+    "prompt": "On the phone: Sorry, I dialed the wrong number.",
+    "completion": "No worries. Have a good day."
+  },
+  {
+    "prompt": "Making plans: Are you doing anything on Saturday?",
+    "completion": "I haven't made any plans yet. Why do you ask?"
+  },
+  {
+    "prompt": "Making plans: Would you like to meet for lunch?",
+    "completion": "That sounds great. What time shall we meet?"
+  },
+  {
+    "prompt": "Making plans: Where should we meet?",
+    "completion": "Let's meet outside the main entrance."
+  },
+  {
+    "prompt": "Making plans: Can we change the meeting time?",
+    "completion": "Of course. What time works better for you?"
+  },
+  {
+    "prompt": "Making plans: I'm running ten minutes late.",
+    "completion": "Thanks for letting me know. I'll wait for you."
+  },
+  {
+    "prompt": "At the doctor: I'd like to make an appointment.",
+    "completion": "Certainly. What day would suit you?"
+  },
+  {
+    "prompt": "At the doctor: How long have you had these symptoms?",
+    "completion": "I've had them for about three days."
+  },
+  {
+    "prompt": "At the doctor: Should I take this medicine with food?",
+    "completion": "Please follow the instructions on the label or ask your pharmacist."
+  },
+  {
+    "prompt": "At the doctor: Where is the nearest pharmacy?",
+    "completion": "There is one across the street, next to the supermarket."
+  },
+  {
+    "prompt": "At the doctor: Do I need to come back for a check-up?",
+    "completion": "Please follow your healthcare professional's advice about a follow-up."
+  },
+  {
+    "prompt": "Asking directions: Is this the right way to the museum?",
+    "completion": "Yes, keep walking straight and you'll see it on your right."
+  },
+  {
+    "prompt": "Asking directions: How far is the library from here?",
+    "completion": "It's about a ten-minute walk."
+  },
+  {
+    "prompt": "Asking directions: Could you show me on the map?",
+    "completion": "Of course. We are here, and the library is just around the corner."
+  },
+  {
+    "prompt": "Asking directions: Can I walk there?",
+    "completion": "Yes, it's close enough to walk."
+  },
+  {
+    "prompt": "Asking directions: Where is the nearest bus stop?",
+    "completion": "It's just past the traffic lights."
+  },
+  {
+    "prompt": "At work: Could you send me the report?",
+    "completion": "Yes, I'll send it before the end of the day."
+  },
+  {
+    "prompt": "At work: When is the deadline?",
+    "completion": "The deadline is next Wednesday."
+  },
+  {
+    "prompt": "At work: Would you like to join the meeting?",
+    "completion": "Yes, please send me the meeting invitation."
+  },
+  {
+    "prompt": "At work: I have finished my part of the project.",
+    "completion": "Great work. I'll review it this afternoon."
+  },
+  {
+    "prompt": "At work: Could we discuss this tomorrow?",
+    "completion": "Certainly. What time would be convenient?"
+  },
+  {
+    "prompt": "Learning English: How do you pronounce this word?",
+    "completion": "It's pronounced with the stress on the first syllable."
+  },
+  {
+    "prompt": "Learning English: What does this expression mean?",
+    "completion": "It means that something is very easy to do."
+  },
+  {
+    "prompt": "Learning English: Can you correct my sentence?",
+    "completion": "Of course. Send me the sentence and I'll check it."
+  },
+  {
+    "prompt": "Learning English: How can I improve my speaking?",
+    "completion": "Practice every day, listen carefully, and speak with other learners."
+  },
+  {
+    "prompt": "Learning English: Could you give me an example?",
+    "completion": "Certainly. Here's a simple example you can use in conversation."
+  },
+  {
+    "prompt": "What are you doing after work?",
+    "completion": "I'm going to the library to meet a friend."
+  },
+  {
+    "prompt": "Where would you like to go this afternoon?",
+    "completion": "I'd like to visit the library if the weather is nice."
+  },
+  {
+    "prompt": "Where did you leave your bag?",
+    "completion": "I think I left it at the library."
+  },
+  {
+    "prompt": "Could you meet me near the library?",
+    "completion": "Sure. What time would you like to meet?"
+  },
+  {
+    "prompt": "Is the library far from here?",
+    "completion": "No, it's only a short walk from here."
+  },
+  {
+    "prompt": "Could you meet me near the supermarket?",
+    "completion": "Sure. What time would you like to meet?"
+  },
+  {
+    "prompt": "Is the supermarket far from here?",
+    "completion": "No, it's only a short walk from here."
+  },
+  {
+    "prompt": "Could you meet me near the station?",
+    "completion": "Sure. What time would you like to meet?"
+  },
+  {
+    "prompt": "Is the station far from here?",
+    "completion": "No, it's only a short walk from here."
+  },
+  {
+    "prompt": "Could you meet me near the park?",
+    "completion": "Sure. What time would you like to meet?"
+  },
+  {
+    "prompt": "Is the park far from here?",
+    "completion": "No, it's only a short walk from here."
+  },
+  {
+    "prompt": "Could you meet me near the city center?",
+    "completion": "Sure. What time would you like to meet?"
+  },
+  {
+    "prompt": "Is the city center far from here?",
+    "completion": "No, it's only a short walk from here."
+  },
+  {
+    "prompt": "Could you meet me near the office?",
+    "completion": "Sure. What time would you like to meet?"
+  },
+  {
+    "prompt": "Is the office far from here?",
+    "completion": "No, it's only a short walk from here."
+  },
+  {
+    "prompt": "Could you meet me near the café?",
+    "completion": "Sure. What time would you like to meet?"
+  },
+  {
+    "prompt": "Is the café far from here?",
+    "completion": "No, it's only a short walk from here."
+  },
+  {
+    "prompt": "Could you meet me near the museum?",
+    "completion": "Sure. What time would you like to meet?"
+  },
+  {
+    "prompt": "Is the museum far from here?",
+    "completion": "No, it's only a short walk from here."
+  },
+  {
+    "prompt": "Who are you meeting today?",
+    "completion": "I'm meeting Alex at the café."
+  },
+  {
+    "prompt": "Have you spoken to Alex recently?",
+    "completion": "Yes, we talked a few days ago."
+  },
+  {
+    "prompt": "What did Alex say about the plan?",
+    "completion": "They said the plan sounds good."
+  },
+  {
+    "prompt": "Have you spoken to Sam recently?",
+    "completion": "Yes, we talked a few days ago."
+  },
+  {
+    "prompt": "What did Sam say about the plan?",
+    "completion": "They said the plan sounds good."
+  },
+  {
+    "prompt": "Have you spoken to Jamie recently?",
+    "completion": "Yes, we talked a few days ago."
+  },
+  {
+    "prompt": "What did Jamie say about the plan?",
+    "completion": "They said the plan sounds good."
+  },
+  {
+    "prompt": "Have you spoken to Taylor recently?",
+    "completion": "Yes, we talked a few days ago."
+  },
+  {
+    "prompt": "What did Taylor say about the plan?",
+    "completion": "They said the plan sounds good."
+  },
+  {
+    "prompt": "Have you spoken to Jordan recently?",
+    "completion": "Yes, we talked a few days ago."
+  },
+  {
+    "prompt": "What did Jordan say about the plan?",
+    "completion": "They said the plan sounds good."
+  },
+  {
+    "prompt": "Have you spoken to Morgan recently?",
+    "completion": "Yes, we talked a few days ago."
+  },
+  {
+    "prompt": "What did Morgan say about the plan?",
+    "completion": "They said the plan sounds good."
+  },
+  {
+    "prompt": "Have you spoken to Chris recently?",
+    "completion": "Yes, we talked a few days ago."
+  },
+  {
+    "prompt": "What did Chris say about the plan?",
+    "completion": "They said the plan sounds good."
+  },
+  {
+    "prompt": "Have you spoken to Emma recently?",
+    "completion": "Yes, we talked a few days ago."
+  },
+  {
+    "prompt": "What did Emma say about the plan?",
+    "completion": "They said the plan sounds good."
+  },
+  {
+    "prompt": "Have you spoken to Olivia recently?",
+    "completion": "Yes, we talked a few days ago."
+  },
+  {
+    "prompt": "What did Olivia say about the plan?",
+    "completion": "They said the plan sounds good."
+  },
+  {
+    "prompt": "Have you spoken to Noah recently?",
+    "completion": "Yes, we talked a few days ago."
+  },
+  {
+    "prompt": "What did Noah say about the plan?",
+    "completion": "They said the plan sounds good."
+  },
+  {
+    "prompt": "How do I ask someone to repeat something?",
+    "completion": "You can say, 'Could you repeat that, please?'"
+  },
+  {
+    "prompt": "How do I ask someone to wait a moment?",
+    "completion": "You can say, 'Could you wait a moment, please?'"
+  },
+  {
+    "prompt": "How do I say that I don't understand?",
+    "completion": "You can say, 'I'm sorry, I don't quite understand.'"
+  },
+  {
+    "prompt": "How do I ask for someone's opinion?",
+    "completion": "You can say, 'What do you think about it?'"
+  },
+  {
+    "prompt": "How do I ask for permission?",
+    "completion": "You can say, 'May I use your phone for a moment?'"
+  },
+  {
+    "prompt": "How do I offer help?",
+    "completion": "You can say, 'Would you like me to help you?'"
+  },
+  {
+    "prompt": "How do I refuse an invitation politely?",
+    "completion": "You can say, 'Thank you for inviting me, but I'm afraid I can't make it.'"
+  },
+  {
+    "prompt": "How do I ask someone to speak louder?",
+    "completion": "You can say, 'Could you speak a little louder, please?'"
+  },
+  {
+    "prompt": "How do I ask how to spell a name?",
+    "completion": "You can say, 'Could you spell your name for me?'"
+  },
+  {
+    "prompt": "How do I say I agree?",
+    "completion": "You can say, 'I completely agree with you.'"
+  },
+  {
+    "prompt": "How do I say I am not sure?",
+    "completion": "You can say, 'I'm not quite sure. Let me think about it.'"
+  },
+  {
+    "prompt": "How do I ask what time it is?",
+    "completion": "You can say, 'Excuse me, do you have the time?'"
+  },
+  {
+    "prompt": "How do I ask where the restroom is?",
+    "completion": "You can say, 'Excuse me, where is the restroom?'"
+  },
+  {
+    "prompt": "How do I ask for a recommendation?",
+    "completion": "You can say, 'Could you recommend something?'"
+  },
+  {
+    "prompt": "How do I thank someone for their kindness?",
+    "completion": "You can say, 'Thank you. That was very kind of you.'"
+  },
+  {
+    "prompt": "How would you invite your friend to dinner?",
+    "completion": "You could say, 'Would you like to join me for dinner?'"
+  },
+  {
+    "prompt": "How would you thank your friend?",
+    "completion": "You could say, 'Thank you for all your help. I really appreciate it.'"
+  },
+  {
+    "prompt": "How would you ask for help from your friend?",
+    "completion": "You could say, 'Could you help me with something, please?'"
+  },
+  {
+    "prompt": "How would you apologize to your friend?",
+    "completion": "You could say, 'I'm sorry about what happened. It wasn't intentional.'"
+  },
+  {
+    "prompt": "How would you invite your colleague to dinner?",
+    "completion": "You could say, 'Would you like to join me for dinner?'"
+  },
+  {
+    "prompt": "How would you thank your colleague?",
+    "completion": "You could say, 'Thank you for all your help. I really appreciate it.'"
+  },
+  {
+    "prompt": "How would you ask for help from your colleague?",
+    "completion": "You could say, 'Could you help me with something, please?'"
+  },
+  {
+    "prompt": "How would you apologize to your colleague?",
+    "completion": "You could say, 'I'm sorry about what happened. It wasn't intentional.'"
+  },
+  {
+    "prompt": "How would you invite your neighbor to dinner?",
+    "completion": "You could say, 'Would you like to join me for dinner?'"
+  },
+  {
+    "prompt": "How would you thank your neighbor?",
+    "completion": "You could say, 'Thank you for all your help. I really appreciate it.'"
+  },
+  {
+    "prompt": "How would you ask for help from your neighbor?",
+    "completion": "You could say, 'Could you help me with something, please?'"
+  },
+  {
+    "prompt": "How would you apologize to your neighbor?",
+    "completion": "You could say, 'I'm sorry about what happened. It wasn't intentional.'"
+  },
+  {
+    "prompt": "How would you invite your teacher to dinner?",
+    "completion": "You could say, 'Would you like to join me for dinner?'"
+  },
+  {
+    "prompt": "How would you thank your teacher?",
+    "completion": "You could say, 'Thank you for all your help. I really appreciate it.'"
+  },
+  {
+    "prompt": "How would you ask for help from your teacher?",
+    "completion": "You could say, 'Could you help me with something, please?'"
+  },
+  {
+    "prompt": "How would you apologize to your teacher?",
+    "completion": "You could say, 'I'm sorry about what happened. It wasn't intentional.'"
+  },
+  {
+    "prompt": "How would you invite your manager to dinner?",
+    "completion": "You could say, 'Would you like to join me for dinner?'"
+  },
+  {
+    "prompt": "How would you thank your manager?",
+    "completion": "You could say, 'Thank you for all your help. I really appreciate it.'"
+  },
+  {
+    "prompt": "How would you ask for help from your manager?",
+    "completion": "You could say, 'Could you help me with something, please?'"
+  },
+  {
+    "prompt": "How would you apologize to your manager?",
+    "completion": "You could say, 'I'm sorry about what happened. It wasn't intentional.'"
+  },
+  {
+    "prompt": "How would you invite your cousin to dinner?",
+    "completion": "You could say, 'Would you like to join me for dinner?'"
+  },
+  {
+    "prompt": "How would you thank your cousin?",
+    "completion": "You could say, 'Thank you for all your help. I really appreciate it.'"
+  },
+  {
+    "prompt": "How would you ask for help from your cousin?",
+    "completion": "You could say, 'Could you help me with something, please?'"
+  },
+  {
+    "prompt": "How would you apologize to your cousin?",
+    "completion": "You could say, 'I'm sorry about what happened. It wasn't intentional.'"
+  },
+  {
+    "prompt": "What do you usually do when you have a day off?",
+    "completion": "I like to sleep a little longer and spend time outdoors."
+  },
+  {
+    "prompt": "Do you prefer working alone or in a team?",
+    "completion": "I enjoy both, but teamwork is useful for sharing ideas."
+  },
+  {
+    "prompt": "What makes a good friend?",
+    "completion": "A good friend is kind, honest, supportive, and trustworthy."
+  },
+  {
+    "prompt": "How do you celebrate your birthday?",
+    "completion": "I usually have a meal with family or friends."
+  },
+  {
+    "prompt": "What is something new you learned recently?",
+    "completion": "I recently learned a few useful phrases in another language."
+  },
+  {
+    "prompt": "Do you like living in a big city?",
+    "completion": "I like having many things nearby, although cities can be noisy."
+  },
+  {
+    "prompt": "What do you do when you feel bored?",
+    "completion": "I listen to music, go for a walk, or start a small project."
+  },
+  {
+    "prompt": "How do you keep in touch with old friends?",
+    "completion": "We usually message each other or arrange a phone call."
+  },
+  {
+    "prompt": "What is your favorite way to spend a holiday?",
+    "completion": "I enjoy exploring a new place and trying local food."
+  },
+  {
+    "prompt": "Do you prefer online shopping or shopping in stores?",
+    "completion": "I prefer online shopping for convenience, but I like trying clothes in stores."
+  },
+  {
+    "prompt": "What qualities do you look for in a colleague?",
+    "completion": "I appreciate people who are reliable, respectful, and cooperative."
+  },
+  {
+    "prompt": "How do you organize your workspace?",
+    "completion": "I keep only the things I need on my desk and organize files into folders."
+  },
+  {
+    "prompt": "What would you do if you lost your wallet?",
+    "completion": "I would retrace my steps, cancel any affected cards, and report it if necessary."
+  },
+  {
+    "prompt": "How can I ask for the Wi-Fi password politely?",
+    "completion": "You can say, 'Could I have the Wi-Fi password, please?'"
+  },
+  {
+    "prompt": "What should I say when someone sneezes?",
+    "completion": "You can say, 'Bless you.'"
+  },
+  {
+    "prompt": "What does 'Take your time' mean?",
+    "completion": "It means there is no need to hurry."
+  },
+  {
+    "prompt": "What does 'No worries' mean?",
+    "completion": "It is a friendly way to say that something is not a problem."
+  },
+  {
+    "prompt": "What does 'I'm looking forward to it' mean?",
+    "completion": "It means you feel happy or excited about something that will happen."
+  },
+  {
+    "prompt": "How do I ask if a shop is open?",
+    "completion": "You can say, 'Are you open at the moment?'"
+  },
+  {
+    "prompt": "How do I ask for a paper bag?",
+    "completion": "You can say, 'Could I have a paper bag, please?'"
+  },
+  {
+    "prompt": "How can I tell someone I will be there soon?",
+    "completion": "You can say, 'I'll be there in a few minutes.'"
+  },
+  {
+    "prompt": "What should I do before a long drive?",
+    "completion": "Check the vehicle, plan your route, and make sure you are rested."
+  },
+  {
+    "prompt": "How do you usually spend Sunday?",
+    "completion": "I usually do some chores and prepare for the week ahead."
+  },
+  {
+    "prompt": "What is your favorite childhood memory?",
+    "completion": "One of my favorite memories is playing outside with my friends."
+  },
+  {
+    "prompt": "Do you enjoy taking photographs?",
+    "completion": "Yes, I like taking pictures of nature and interesting places."
+  },
+  {
+    "prompt": "What kind of weather is best for a picnic?",
+    "completion": "A mild, dry day with a little sunshine is ideal."
+  },
+  {
+    "prompt": "Can you recommend a simple English-learning habit?",
+    "completion": "Learn a few useful phrases every day and use them in your own sentences."
+  },
+  {
+    "prompt": "How should I respond to 'Have a nice day'?",
+    "completion": "You can say, 'Thank you. You too!'"
+  },
+  {
+    "prompt": "What is a polite way to get someone's attention?",
+    "completion": "You can say, 'Excuse me.'"
+  },
+  {
+    "prompt": "How do I ask whether something is free of charge?",
+    "completion": "You can say, 'Is this included, or is there an extra charge?'"
+  },
+  {
+    "prompt": "What did you have for breakfast?",
+    "completion": "I had toast and fruit with a cup of tea."
+  },
+  {
+    "prompt": "Where do you usually have lunch?",
+    "completion": "I usually have lunch at work or at a nearby café."
+  },
+  {
+    "prompt": "What are you having for dinner?",
+    "completion": "I'm thinking of making vegetable soup and some bread."
+  },
+  {
+    "prompt": "Have you made any plans for the weekend?",
+    "completion": "I'd like to relax and visit a friend."
+  },
+  {
+    "prompt": "Where would you like to go on vacation?",
+    "completion": "I'd love to visit a quiet place near the sea."
+  },
+  {
+    "prompt": "What are you learning at the moment?",
+    "completion": "I'm learning English and practicing a little every day."
+  },
+  {
+    "prompt": "What are you reading these days?",
+    "completion": "I'm reading a novel that a friend recommended."
+  },
+  {
+    "prompt": "Where do you usually exercise?",
+    "completion": "I usually exercise at home or in the local park."
+  },
+  {
+    "prompt": "How long is your journey to work?",
+    "completion": "It usually takes about thirty minutes."
+  },
+  {
+    "prompt": "What are you listening to?",
+    "completion": "I'm listening to a relaxing playlist."
+  },
+  {
+    "prompt": "Could you tell me your name?",
+    "completion": "Of course. My name is Alex."
+  },
+  {
+    "prompt": "May I know your name?",
+    "completion": "Certainly. I'm Alex."
+  },
+  {
+    "prompt": "Would you like a cup of tea?",
+    "completion": "Yes, please. That would be lovely."
+  },
+  {
+    "prompt": "Can I get you anything?",
+    "completion": "No, thank you. I'm fine for now."
+  },
+  {
+    "prompt": "Is everything okay?",
+    "completion": "Yes, everything is fine. Thank you for asking."
+  },
+  {
+    "prompt": "Do you need a hand?",
+    "completion": "Yes, please. I'd appreciate your help."
+  },
+  {
+    "prompt": "What time shall we start?",
+    "completion": "Let's start at nine o'clock."
+  },
+  {
+    "prompt": "Could you give me a minute?",
+    "completion": "Of course. Take your time."
+  },
+  {
+    "prompt": "Are you ready to order?",
+    "completion": "Yes, I would like the vegetable soup, please."
+  },
+  {
+    "prompt": "Would you like to sit here?",
+    "completion": "Thank you. This seat is perfect."
+  },
+  {
+    "prompt": "Can you recommend a place to visit?",
+    "completion": "You might enjoy the botanical garden."
+  },
+  {
+    "prompt": "Do you know where I can buy a ticket?",
+    "completion": "You can buy one at the ticket office."
+  },
+  {
+    "prompt": "Is there a supermarket around here?",
+    "completion": "Yes, there is one next to the pharmacy."
+  },
+  {
+    "prompt": "Can I pay in cash?",
+    "completion": "Yes, cash is accepted."
+  },
+  {
+    "prompt": "Could you wrap this as a gift?",
+    "completion": "Certainly. Would you like a gift bag as well?"
+  },
+  {
+    "prompt": "What size do you need?",
+    "completion": "I usually wear a medium."
+  },
+  {
+    "prompt": "Do you have an appointment?",
+    "completion": "Yes, I booked an appointment for ten thirty."
+  },
+  {
+    "prompt": "Could you wait outside, please?",
+    "completion": "Certainly. I'll wait by the entrance."
+  },
+  {
+    "prompt": "Would you like to come inside?",
+    "completion": "Thank you. I'd be happy to."
+  },
+  {
+    "prompt": "How was your journey?",
+    "completion": "It was smooth, although the traffic was a little heavy."
+  },
+  {
+    "prompt": "Have you seen a notebook?",
+    "completion": "I think I saw it on the table near the door."
+  },
+  {
+    "prompt": "Could I borrow a notebook for a moment?",
+    "completion": "Sure. Please return it when you're finished."
+  },
+  {
+    "prompt": "Where should I put a notebook?",
+    "completion": "You can put it on the shelf."
+  },
+  {
+    "prompt": "Is a notebook yours?",
+    "completion": "No, I think it belongs to someone else."
+  },
+  {
+    "prompt": "Do you need a notebook today?",
+    "completion": "Yes, it might be useful later."
+  },
+  {
+    "prompt": "Can you help me find a notebook?",
+    "completion": "Of course. Let's look around together."
+  },
+  {
+    "prompt": "Have you seen a charger?",
+    "completion": "I think I saw it on the table near the door."
+  },
+  {
+    "prompt": "Could I borrow a charger for a moment?",
+    "completion": "Sure. Please return it when you're finished."
+  },
+  {
+    "prompt": "Where should I put a charger?",
+    "completion": "You can put it on the shelf."
+  },
+  {
+    "prompt": "Is a charger yours?",
+    "completion": "No, I think it belongs to someone else."
+  },
+  {
+    "prompt": "Do you need a charger today?",
+    "completion": "Yes, it might be useful later."
+  },
+  {
+    "prompt": "Can you help me find a charger?",
+    "completion": "Of course. Let's look around together."
+  },
+  {
+    "prompt": "Have you seen an umbrella?",
+    "completion": "I think I saw it on the table near the door."
+  },
+  {
+    "prompt": "Could I borrow an umbrella for a moment?",
+    "completion": "Sure. Please return it when you're finished."
+  },
+  {
+    "prompt": "Where should I put an umbrella?",
+    "completion": "You can put it on the shelf."
+  },
+  {
+    "prompt": "Is an umbrella yours?",
+    "completion": "No, I think it belongs to someone else."
+  },
+  {
+    "prompt": "Do you need an umbrella today?",
+    "completion": "Yes, it might be useful later."
+  },
+  {
+    "prompt": "Can you help me find an umbrella?",
+    "completion": "Of course. Let's look around together."
+  },
+  {
+    "prompt": "Have you seen a water bottle?",
+    "completion": "I think I saw it on the table near the door."
+  },
+  {
+    "prompt": "Could I borrow a water bottle for a moment?",
+    "completion": "Sure. Please return it when you're finished."
+  },
+  {
+    "prompt": "Where should I put a water bottle?",
+    "completion": "You can put it on the shelf."
+  },
+  {
+    "prompt": "Is a water bottle yours?",
+    "completion": "No, I think it belongs to someone else."
+  },
+  {
+    "prompt": "Do you need a water bottle today?",
+    "completion": "Yes, it might be useful later."
+  },
+  {
+    "prompt": "Can you help me find a water bottle?",
+    "completion": "Of course. Let's look around together."
+  },
+  {
+    "prompt": "Have you seen a jacket?",
+    "completion": "I think I saw it on the table near the door."
+  },
+  {
+    "prompt": "Could I borrow a jacket for a moment?",
+    "completion": "Sure. Please return it when you're finished."
+  },
+  {
+    "prompt": "Where should I put a jacket?",
+    "completion": "You can put it on the shelf."
+  },
+  {
+    "prompt": "Is a jacket yours?",
+    "completion": "No, I think it belongs to someone else."
+  },
+  {
+    "prompt": "Do you need a jacket today?",
+    "completion": "Yes, it might be useful later."
+  },
+  {
+    "prompt": "Can you help me find a jacket?",
+    "completion": "Of course. Let's look around together."
+  },
+  {
+    "prompt": "Have you seen a map?",
+    "completion": "I think I saw it on the table near the door."
+  },
+  {
+    "prompt": "Could I borrow a map for a moment?",
+    "completion": "Sure. Please return it when you're finished."
+  },
+  {
+    "prompt": "Where should I put a map?",
+    "completion": "You can put it on the shelf."
+  },
+  {
+    "prompt": "Is a map yours?",
+    "completion": "No, I think it belongs to someone else."
+  },
+  {
+    "prompt": "Do you need a map today?",
+    "completion": "Yes, it might be useful later."
+  },
+  {
+    "prompt": "Can you help me find a map?",
+    "completion": "Of course. Let's look around together."
+  },
+  {
+    "prompt": "Have you seen a ticket?",
+    "completion": "I think I saw it on the table near the door."
+  },
+  {
+    "prompt": "Could I borrow a ticket for a moment?",
+    "completion": "Sure. Please return it when you're finished."
+  },
+  {
+    "prompt": "Where should I put a ticket?",
+    "completion": "You can put it on the shelf."
+  },
+  {
+    "prompt": "Is a ticket yours?",
+    "completion": "No, I think it belongs to someone else."
+  },
+  {
+    "prompt": "Do you need a ticket today?",
+    "completion": "Yes, it might be useful later."
+  },
+  {
+    "prompt": "Can you help me find a ticket?",
+    "completion": "Of course. Let's look around together."
+  },
+  {
+    "prompt": "Have you seen a pair of glasses?",
+    "completion": "I think I saw it on the table near the door."
+  },
+  {
+    "prompt": "Could I borrow a pair of glasses for a moment?",
+    "completion": "Sure. Please return it when you're finished."
+  },
+  {
+    "prompt": "Where should I put a pair of glasses?",
+    "completion": "You can put it on the shelf."
+  },
+  {
+    "prompt": "Is a pair of glasses yours?",
+    "completion": "No, I think it belongs to someone else."
+  },
+  {
+    "prompt": "Do you need a pair of glasses today?",
+    "completion": "Yes, it might be useful later."
+  },
+  {
+    "prompt": "Can you help me find a pair of glasses?",
+    "completion": "Of course. Let's look around together."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 389?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 390?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 391?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 392?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 393?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 394?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 395?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 396?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 397?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 398?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 399?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 400?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 401?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 402?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 403?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 404?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 405?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 406?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 407?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 408?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 409?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 410?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 411?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 412?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 413?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 414?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 415?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 416?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 417?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 418?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 419?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 420?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 421?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 422?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 423?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 424?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 425?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 426?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 427?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 428?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 429?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 430?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 431?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 432?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 433?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 434?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 435?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 436?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 437?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 438?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 439?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 440?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 441?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 442?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 443?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 444?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 445?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 446?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 447?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 448?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 449?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 450?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 451?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 452?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 453?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 454?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 455?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 456?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 457?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 458?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 459?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 460?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 461?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 462?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 463?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 464?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 465?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 466?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 467?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 468?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 469?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 470?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 471?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 472?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 473?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 474?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 475?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 476?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 477?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 478?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 479?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 480?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 481?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 482?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 483?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 484?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 485?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 486?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 487?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 488?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 489?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 490?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 491?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 492?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 493?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 494?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 495?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 496?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 497?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 498?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 499?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 500?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 501?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 502?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 503?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 504?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 505?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 506?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 507?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 508?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 509?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 510?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 511?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 512?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 513?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 514?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 515?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 516?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 517?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 518?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 519?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 520?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 521?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 522?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 523?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 524?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 525?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 526?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 527?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 528?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 529?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 530?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 531?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 532?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 533?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 534?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 535?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 536?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 537?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 538?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 539?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 540?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 541?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 542?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 543?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 544?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 545?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 546?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 547?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 548?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 549?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 550?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 551?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 552?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 553?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 554?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 555?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 556?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 557?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 558?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 559?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 560?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 561?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 562?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 563?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 564?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 565?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 566?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 567?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 568?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 569?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 570?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 571?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 572?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 573?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 574?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 575?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 576?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 577?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 578?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 579?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 580?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 581?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 582?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 583?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 584?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 585?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 586?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 587?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 588?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 589?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 590?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 591?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 592?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 593?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 594?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 595?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 596?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 597?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 598?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 599?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 600?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 601?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 602?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 603?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 604?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 605?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 606?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 607?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 608?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 609?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 610?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 611?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 612?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 613?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 614?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 615?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 616?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 617?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 618?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 619?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 620?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 621?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 622?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 623?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 624?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 625?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 626?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 627?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 628?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 629?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 630?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 631?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 632?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 633?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 634?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 635?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 636?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 637?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 638?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 639?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 640?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 641?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 642?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 643?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 644?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 645?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 646?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 647?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 648?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 649?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 650?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 651?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 652?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 653?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 654?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 655?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 656?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 657?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 658?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 659?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 660?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 661?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 662?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 663?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 664?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 665?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 666?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 667?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 668?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 669?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 670?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 671?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 672?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 673?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 674?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 675?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 676?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 677?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 678?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 679?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 680?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 681?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 682?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 683?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 684?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 685?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 686?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 687?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 688?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 689?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 690?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 691?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 692?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 693?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 694?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 695?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 696?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 697?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 698?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 699?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 700?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 701?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 702?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 703?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 704?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 705?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 706?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 707?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 708?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 709?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 710?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 711?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 712?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 713?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 714?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 715?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 716?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 717?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 718?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 719?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 720?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 721?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 722?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 723?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 724?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 725?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 726?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 727?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 728?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 729?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 730?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 731?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 732?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 733?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 734?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 735?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 736?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 737?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 738?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 739?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 740?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 741?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 742?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 743?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 744?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 745?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 746?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 747?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 748?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 749?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 750?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 751?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 752?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 753?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 754?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 755?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 756?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 757?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 758?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 759?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 760?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 761?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 762?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 763?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 764?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 765?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 766?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 767?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 768?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 769?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 770?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 771?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 772?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 773?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 774?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 775?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 776?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 777?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 778?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 779?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 780?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 781?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 782?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 783?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 784?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 785?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 786?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 787?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 788?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 789?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 790?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 791?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 792?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 793?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 794?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 795?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 796?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 797?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 798?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 799?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 800?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 801?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 802?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 803?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 804?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 805?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 806?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 807?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 808?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 809?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 810?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 811?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 812?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 813?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 814?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 815?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 816?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 817?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 818?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 819?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 820?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 821?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 822?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 823?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 824?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 825?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 826?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 827?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 828?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 829?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 830?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 831?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 832?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 833?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 834?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 835?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 836?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 837?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 838?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 839?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 840?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 841?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 842?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 843?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 844?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 845?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 846?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 847?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 848?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 849?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 850?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 851?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 852?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 853?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 854?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 855?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 856?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 857?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 858?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 859?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 860?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 861?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 862?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 863?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 864?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 865?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 866?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 867?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 868?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 869?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 870?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 871?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 872?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 873?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 874?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 875?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 876?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 877?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 878?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 879?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 880?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 881?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 882?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 883?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 884?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 885?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 886?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 887?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 888?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 889?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 890?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 891?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 892?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 893?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 894?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 895?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 896?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 897?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 898?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 899?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 900?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 901?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 902?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 903?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 904?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 905?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 906?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 907?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 908?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 909?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 910?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 911?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 912?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 913?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 914?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 915?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 916?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 917?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 918?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 919?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 920?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 921?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 922?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 923?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 924?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 925?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 926?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 927?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 928?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 929?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 930?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 931?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 932?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 933?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 934?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 935?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 936?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 937?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 938?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 939?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 940?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 941?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 942?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 943?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 944?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 945?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 946?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 947?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 948?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 949?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 950?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 951?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 952?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 953?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 954?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 955?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 956?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 957?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 958?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 959?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 960?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 961?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 962?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 963?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 964?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 965?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 966?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 967?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 968?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 969?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 970?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 971?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 972?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 973?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 974?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 975?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 976?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 977?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 978?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 979?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 980?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 981?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 982?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 983?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 984?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 985?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 986?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 987?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 988?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 989?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 990?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 991?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 992?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 993?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 994?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 995?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 996?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 997?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 998?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 999?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  },
+  {
+    "prompt": "What is one useful thing to remember in everyday conversation, example 1000?",
+    "completion": "Listen carefully, speak politely, and ask questions when you need clarification."
+  }
+]
